@@ -1,0 +1,107 @@
+/* Global Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+  background-color: #0f172a; /* dark navy */
+  color: #f9fafb;            /* very light text */
+  line-height: 1.6;
+  padding: 0 1rem;
+}
+
+/* Layout */
+header,
+main,
+footer {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 2.5rem 1rem 2rem 1rem;
+}
+
+header h1 {
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 2.4rem;
+  color: #22c55e; /* green accent */
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  font-size: 1rem;
+  color: #e5e7eb; /* lighter gray text */
+}
+
+/* Sections */
+section {
+  background-color: #111827; /* slightly lighter than body */
+  border: 1px solid #1f2937;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+section h2 {
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 1.5rem;
+  color: #22c55e;
+  margin-bottom: 0.75rem;
+}
+
+section p {
+  font-size: 0.95rem;
+  margin-bottom: 0.75rem;
+}
+
+/* Video Wrapper and iframe */
+.video-wrapper {
+  margin: 0.75rem 0;
+}
+
+/* Responsive iframe */
+iframe {
+  max-width: 100%;
+  width: 100%;
+  height: 315px;
+  border: none;
+}
+
+/* Citation style */
+.citation {
+  font-size: 0.85rem;
+  color: #9ca3af;
+}
+
+.citation a {
+  color: #38bdf8; /* blue accent */
+  text-decoration: none;
+}
+
+.citation a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1.5rem 0 2rem 0;
+  font-size: 0.9rem;
+  color: #9ca3af;
+}
+
+footer a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
